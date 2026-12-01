@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANTERNDUSK — Best Pirate Game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0A2029; }
+  body { min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+  canvas {
+    display: block;
+    width: min(1280px, 100vw);
+    height: auto;
+    max-height: 100vh;
+    outline: none;
+  }
+  canvas:focus-visible { outline: 3px solid #E8A83E; outline-offset: 2px; }
+  .sr-only {
+    position: absolute; width: 1px; height: 1px;
+    margin: -1px; padding: 0; overflow: hidden;
+    clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+</style>
+</head>
+<body>
+<h1 class="sr-only">LANTERNDUSK — Best Pirate Game</h1>
+<canvas id="game" width="1280" height="800" tabindex="0" role="application"
+  aria-label="LANTERNDUSK, a pirate game. Sail, buy cacao at Copperlaw Reach, dump cargo to level your guns, fire on the Crimson Sloop, and close the tally. Keys: P port, 1-3 pick, Enter buy, C dump, Space fire, D tally, R restart."></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
